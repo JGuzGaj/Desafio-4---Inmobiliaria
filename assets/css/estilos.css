@@ -125,7 +125,7 @@ button:hover {
   }
 }
 .main-section {
-    background-image: url('./assets/img/img-main.jpeg');
+    background-image: url('https://jguzgaj.github.io/Desafio-4---Inmobiliaria/assets/img/img-main.jpeg');
     background-size: cover;
     background-position: center;
     height: 300px;
