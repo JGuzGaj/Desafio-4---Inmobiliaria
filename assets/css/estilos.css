@@ -125,8 +125,8 @@ button:hover {
   }
 }
 .main-section {
-    background-image: url('/assets/img/img-main.jpeg');
-    background-size: cover; /* La imagen cubrirá todo el ancho y largo */
+    background-image: url('./assets/img/img-main.jpeg');
+    background-size: cover;
     background-position: center;
     height: 300px;
     display: flex;
